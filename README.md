@@ -4,7 +4,9 @@
 
 ![the game!](project-screenshot.png)
 
-This is my first piece of code written in bash  It is a number guessing game where the user has to guess a number depending on the difficulty they choose.
+This is my first piece of code written in bash 
+
+It is a number guessing game where the user has to guess a number depending on the difficulty they choose.
 
 ```bash
 bash game.sh
