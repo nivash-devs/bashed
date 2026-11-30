@@ -67,9 +67,9 @@ while true; do
             break
         fi
         if [ "$guesses" -lt "$number" ]; then
-            echo "go higher bro"
+            echo -e "${GREEN}go higher bro${RESET}"
         elif [ "$guesses" -gt "$number" ]; then
-            echo "go lower bro"
+            echo -e "${BLUE}go lower bro${RESET}"
         fi
     done
 
