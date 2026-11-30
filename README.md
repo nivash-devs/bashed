@@ -1,13 +1,32 @@
-# the insanely cool *guessing* game coded in bash
+# guess bro
+the insanely cool *guessing* game coded in bash
 
-## this code took me 2 hours (truly worth it)
+The project is a simple number guessing game where the user has to guess a number in 10 triesdepending on the difficulty the user chooses.
+
+## why did i make this?
+
+I made this game because I wanted to learn bash and making a game was a fun way to do it!
+
+## requirments
+
+- bash shell
+- curl
+
+## install
+
+run the following command in your terminal to install the game
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/nivash-devs/bashed/main/install.sh | bash
+```
+
+start the game with the following command
+
+```bash
+guess-bro
+```
 
 ![the game!](project-screenshot.png)
 
-This is my first piece of code written in bash 
 
-It is a number guessing game where the user has to guess a number depending on the difficulty they choose.
 
-```bash
-bash game.sh
-```

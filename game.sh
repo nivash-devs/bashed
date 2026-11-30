@@ -11,6 +11,7 @@ clear
 echo "cooking..."
 sleep 1
 echo -e "${GREEN}done${RESET}"
+echo -e "${YELLOW}type quit to leave the game${RESET}"
 
 echo -e "${BLUE}"
 cat <<"EOF"
