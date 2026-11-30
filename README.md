@@ -1,4 +1,5 @@
 # guess bro
+
 the insanely cool *guessing* game coded in bash
 
 The project is a simple number guessing game where the user has to guess a number in 10 triesdepending on the difficulty the user chooses.
