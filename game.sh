@@ -8,7 +8,7 @@ clear
 
 echo "cooking..."
 sleep 1
-echo "done"
+echo -e "${GREEN}done${RESET}"
 
 echo -e "${BLUE}"
 cat <<"EOF"
@@ -44,7 +44,7 @@ while true; do
             number=$((RANDOM % 1000 + 1))
             break
         else
-            echo "pick easy/medium/hard"
+            echo  -e "${RED}put a valid difficulty${RESET}"
         fi
     done
 
@@ -55,7 +55,7 @@ while true; do
             exit
         fi
         if [[ ! "$guesses" =~ ^[0-9]+$ ]]; then
-            echo "use only numbers"
+            echo -e "${RED}use ${RESET}only numbers"
             guesses=0
             continue
         fi
