@@ -7,7 +7,7 @@ The project is a simple number guessing game where the user has to guess a numbe
 
 I made this game because I wanted to learn bash and making a game was a fun way to do it!
 
-## requirments
+## requirements
 
 - bash shell
 - curl
